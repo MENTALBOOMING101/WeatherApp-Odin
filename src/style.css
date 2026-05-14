@@ -1,0 +1,56 @@
+body {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.header {
+  text-align: center;
+  padding: 10px;
+  background-color: aqua;
+  margin: 0;
+}
+.content {
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+  justify-content: center;
+}
+.content > div > div {
+  text-align: center;
+  padding-bottom: 10px;
+}
+.content > div {
+  padding: 10px;
+  border: 2px solid black;
+}
+img {
+  height: 200px;
+
+  margin: auto;
+  /* width: 50%; */
+}
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  --c: #000;
+  width: fit-content;
+  font-weight: bold;
+  font-family: monospace;
+  font-size: 30px;
+  color: #0000;
+  overflow: hidden;
+  text-shadow:
+    0 0 var(--c),
+    11ch 0 var(--c);
+  animation: l6 2s infinite linear;
+}
+.loader:before {
+  content: "Loading...";
+}
+@keyframes l6 {
+  to {
+    text-shadow:
+      -11ch 0 var(--c),
+      0ch 0 var(--c);
+  }
+}
